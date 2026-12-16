@@ -1,9 +1,219 @@
 {
  "city": "chennai",
- "detail": "Cloudflare challenge: browser fetch HTTP 403 on 'Attention Required! | Cloudflare' (from GitHub's servers)",
+ "detail": "22 show(s) at 1 venue(s): PVR: Palazzo, The Nexus Vijaya Mall",
  "event_code": "ET00526290",
- "movie": "Avengers Doomsday",
- "state": {},
- "status": "blocked",
+ "movie": "Dune: Part Three",
+ "state": {
+  "dates": {
+   "20261216": "BOOKABLE",
+   "20261217": "BOOKABLE",
+   "20261218": "BOOKABLE",
+   "20261219": "BOOKABLE",
+   "20261220": "BOOKABLE",
+   "20261221": "NOT_OPEN",
+   "20261222": "NOT_OPEN"
+  },
+  "shows": {
+   "PVPZ|41457|20261216|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261216",
+    "price": "508.34",
+    "status": "1",
+    "time": "07:45 PM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41458|20261216|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261216",
+    "price": "508.34",
+    "status": "0",
+    "time": "11:00 PM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41469|20261217|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261217",
+    "price": "508.34",
+    "status": "1",
+    "time": "07:45 PM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41470|20261217|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261217",
+    "price": "508.34",
+    "status": "1",
+    "time": "11:00 PM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41471|20261217|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261217",
+    "price": "508.34",
+    "status": "1",
+    "time": "09:40 AM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41472|20261217|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261217",
+    "price": "508.34",
+    "status": "1",
+    "time": "01:05 PM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41473|20261217|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261217",
+    "price": "508.34",
+    "status": "1",
+    "time": "04:30 PM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41474|20261218|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261218",
+    "price": "508.34",
+    "status": "1",
+    "time": "09:40 AM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41475|20261218|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261218",
+    "price": "508.34",
+    "status": "1",
+    "time": "01:05 PM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41476|20261218|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261218",
+    "price": "508.34",
+    "status": "1",
+    "time": "04:30 PM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41477|20261218|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261218",
+    "price": "508.34",
+    "status": "1",
+    "time": "07:45 PM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41478|20261218|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261218",
+    "price": "508.34",
+    "status": "1",
+    "time": "11:00 PM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41559|20261219|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261219",
+    "price": "508.34",
+    "status": "1",
+    "time": "09:40 AM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41560|20261219|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261219",
+    "price": "508.34",
+    "status": "1",
+    "time": "01:05 PM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41561|20261219|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261219",
+    "price": "508.34",
+    "status": "1",
+    "time": "04:30 PM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41562|20261219|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261219",
+    "price": "508.34",
+    "status": "1",
+    "time": "07:45 PM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41563|20261219|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261219",
+    "price": "508.34",
+    "status": "1",
+    "time": "11:00 PM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41564|20261220|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261220",
+    "price": "508.34",
+    "status": "1",
+    "time": "09:40 AM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41565|20261220|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261220",
+    "price": "508.34",
+    "status": "1",
+    "time": "01:05 PM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41566|20261220|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261220",
+    "price": "508.34",
+    "status": "1",
+    "time": "04:30 PM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41567|20261220|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261220",
+    "price": "508.34",
+    "status": "1",
+    "time": "07:45 PM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   },
+   "PVPZ|41568|20261220|ELITE": {
+    "attr": "IMAX",
+    "cat": "ELITE",
+    "date": "20261220",
+    "price": "508.34",
+    "status": "1",
+    "time": "11:00 PM",
+    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
+   }
+  }
+ },
+ "status": "open",
  "theatre": "PVR: Palazzo, The Nexus Vijaya Mall"
 }
