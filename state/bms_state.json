@@ -127,7 +127,7 @@
     "cat": "ELITE",
     "date": "20261219",
     "price": "508.34",
-    "status": "2",
+    "status": "1",
     "time": "04:30 PM",
     "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
    },
@@ -145,7 +145,7 @@
     "cat": "ELITE",
     "date": "20261219",
     "price": "508.34",
-    "status": "2",
+    "status": "1",
     "time": "11:00 PM",
     "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
    },
@@ -154,7 +154,7 @@
     "cat": "ELITE",
     "date": "20261220",
     "price": "508.34",
-    "status": "1",
+    "status": "2",
     "time": "09:40 AM",
     "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
    },
@@ -163,7 +163,7 @@
     "cat": "ELITE",
     "date": "20261220",
     "price": "508.34",
-    "status": "1",
+    "status": "2",
     "time": "01:05 PM",
     "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
    },
@@ -172,7 +172,7 @@
     "cat": "ELITE",
     "date": "20261220",
     "price": "508.34",
-    "status": "1",
+    "status": "2",
     "time": "04:30 PM",
     "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
    },
@@ -181,7 +181,7 @@
     "cat": "ELITE",
     "date": "20261220",
     "price": "508.34",
-    "status": "1",
+    "status": "2",
     "time": "07:45 PM",
     "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
    },
@@ -190,7 +190,7 @@
     "cat": "ELITE",
     "date": "20261220",
     "price": "508.34",
-    "status": "1",
+    "status": "2",
     "time": "11:00 PM",
     "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
    }
