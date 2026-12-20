@@ -1,6 +1,6 @@
 {
  "city": "chennai",
- "detail": "Cloudflare challenge: browser fetch HTTP 403 on 'Attention Required! | Cloudflare' (from GitHub's servers)",
+ "detail": "20 show(s) at 1 venue(s): PVR: Palazzo, The Nexus Vijaya Mall",
  "event_code": "ET00526290",
  "movie": "Dune: Part Three",
  "state": {
@@ -196,6 +196,6 @@
    }
   }
  },
- "status": "blocked",
+ "status": "open",
  "theatre": "PVR: Palazzo, The Nexus Vijaya Mall"
 }
