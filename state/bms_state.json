@@ -1,6 +1,6 @@
 {
  "city": "chennai",
- "detail": "15 show(s) at 1 venue(s): PVR: Palazzo, The Nexus Vijaya Mall",
+ "detail": "13 show(s) at 1 venue(s): PVR: Palazzo, The Nexus Vijaya Mall",
  "event_code": "ET00526290",
  "movie": "Dune: Part Three",
  "state": {
@@ -14,24 +14,6 @@
    "20261227": "NOT_OPEN"
   },
   "shows": {
-   "PVPZ|42712|20261221|ELITE": {
-    "attr": "IMAX",
-    "cat": "ELITE",
-    "date": "20261221",
-    "price": "508.34",
-    "status": "2",
-    "time": "09:40 AM",
-    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
-   },
-   "PVPZ|42713|20261221|ELITE": {
-    "attr": "IMAX",
-    "cat": "ELITE",
-    "date": "20261221",
-    "price": "508.34",
-    "status": "2",
-    "time": "01:05 PM",
-    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
-   },
    "PVPZ|42714|20261221|ELITE": {
     "attr": "IMAX",
     "cat": "ELITE",
