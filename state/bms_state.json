@@ -1,6 +1,6 @@
 {
  "city": "chennai",
- "detail": "Cloudflare challenge: browser fetch HTTP 403 on 'Attention Required! | Cloudflare' (from GitHub's servers)",
+ "detail": "11 show(s) at 1 venue(s): PVR: Palazzo, The Nexus Vijaya Mall",
  "event_code": "ET00526290",
  "movie": "Dune: Part Three",
  "state": {
@@ -14,42 +14,6 @@
    "20270107": "NOT_OPEN"
   },
   "shows": {
-   "PVPZ|43228|20270101|ELITE": {
-    "attr": "IMAX",
-    "cat": "ELITE",
-    "date": "20270101",
-    "price": "508.34",
-    "status": "3",
-    "time": "10:10 AM",
-    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
-   },
-   "PVPZ|43229|20270101|ELITE": {
-    "attr": "IMAX",
-    "cat": "ELITE",
-    "date": "20270101",
-    "price": "508.34",
-    "status": "2",
-    "time": "01:25 PM",
-    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
-   },
-   "PVPZ|43230|20270101|ELITE": {
-    "attr": "IMAX",
-    "cat": "ELITE",
-    "date": "20270101",
-    "price": "508.34",
-    "status": "2",
-    "time": "04:40 PM",
-    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
-   },
-   "PVPZ|43231|20270101|ELITE": {
-    "attr": "IMAX",
-    "cat": "ELITE",
-    "date": "20270101",
-    "price": "508.34",
-    "status": "3",
-    "time": "08:00 PM",
-    "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
-   },
    "PVPZ|43232|20270101|ELITE": {
     "attr": "IMAX",
     "cat": "ELITE",
@@ -64,7 +28,7 @@
     "cat": "ELITE",
     "date": "20270102",
     "price": "508.34",
-    "status": "3",
+    "status": "2",
     "time": "10:10 AM",
     "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
    },
@@ -91,7 +55,7 @@
     "cat": "ELITE",
     "date": "20270102",
     "price": "508.34",
-    "status": "3",
+    "status": "2",
     "time": "08:00 PM",
     "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
    },
@@ -118,7 +82,7 @@
     "cat": "ELITE",
     "date": "20270103",
     "price": "508.34",
-    "status": "3",
+    "status": "2",
     "time": "01:25 PM",
     "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
    },
@@ -127,7 +91,7 @@
     "cat": "ELITE",
     "date": "20270103",
     "price": "508.34",
-    "status": "3",
+    "status": "2",
     "time": "04:40 PM",
     "venue": "PVR: Palazzo, The Nexus Vijaya Mall"
    },
@@ -151,6 +115,6 @@
    }
   }
  },
- "status": "blocked",
+ "status": "open",
  "theatre": "PVR: Palazzo, The Nexus Vijaya Mall"
 }
